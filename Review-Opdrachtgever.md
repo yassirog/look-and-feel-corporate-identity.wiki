@@ -9,3 +9,5 @@ De feedback is:
 
 Deze feedback zal ik zeker meenemen naar mijn volgende project(en). 
 
+EDIT: Ik heb bij dezelfde opdrachtgever verder gewerkt en foto's gebruikt en bijvoorbeeld een form en een leuke scroll interactie toegevoegd.
+
