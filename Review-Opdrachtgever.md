@@ -7,5 +7,5 @@ De feedback is:
 * Beetje kaal/eentonig
 
 
-Deze feedback zal ik zeker meenemen naar mijn volgende project. 
+Deze feedback zal ik zeker meenemen naar mijn volgende project(en). 
 
