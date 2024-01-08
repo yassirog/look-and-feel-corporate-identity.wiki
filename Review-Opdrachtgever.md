@@ -7,6 +7,7 @@ De feedback is:
 * Beetje kaal/eentonig
 
 **Wat kan ik doen om dit te verbeteren?:**
+
 Ik denk dat ik een foto na een stuk tekst kan doen, zodat het ook voor de gebruiker leuker is om een tekst te lezen. Verder ook dat een gebruiker iets kan doen op de website los van alleen een tekst lezen.
 
 Deze feedback zal ik zeker meenemen naar mijn volgende project(en). 
