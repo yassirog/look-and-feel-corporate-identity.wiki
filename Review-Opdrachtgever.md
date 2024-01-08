@@ -4,4 +4,8 @@ Bij de opdrachtgever heb ik verschillende feedback gekregen.
 De feedback is:
 * Meer foto's gebruiken
 * Meer interacties maken voor de gebruiker
+* Beetje kaal/eentonig
+
+
+Deze feedback zal ik zeker meenemen naar mijn volgende project. 
 
