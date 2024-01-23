@@ -1,3 +1,4 @@
-Ik heb een hele nieuwe site gemaakt voor b-RAIN met hun informatie tekst op het website. Enige wat er een beetje jammer is, is dat de website een beetje kaal is.
+## Inleiding
+We hebben aan het begin van dit project een opdrachtgever aangewezen gekregen en in mijn geval was dit het bedrijf: Unc Inc. Ik en mijn squad gingen gelijk research doen naar het bedrijf en gingen direct een briefing schrijven.
 
-Voordat ik was begonnen met b-RAIN Spatwater site, was ik bezig met de Funda site, doordat ik een hele nieuwe site moest maken kwam ik erg in tijdnood. Alhoewel ik de livingstyleguide heb toegepast.
+We hebben aan het begin van dit project een opdrachtgever aangewezen gekregen en in mijn geval was dit het bedrijf: Funda. Aangezien ik al Funda had gedaan, hoorde ik opeens dat ik van opdrachtgever mocht switchen. Ik heb dit uiteindelijk gedaan, en verandert naar bRAIN. Nadat ik bRAIN had gekozen, moest ik aan de slag met hun huisstijl en daarmee een website maken. Ik heb later de debriefing gekregen van een klasgenoot en hiermee kon ik beginnen met aan het website te bouwen.
