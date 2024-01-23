@@ -1,7 +1,6 @@
-Welkom op mijn the-startup-responsive-interactieve-website wiki die over het bedrijf Unc Inc gaat.
+Welkom op mijn the-startup-responsive-interactieve-website wiki die over het website met de livingstyle guide van bRAIN gaat.
 
 
-Welkom op mijn the-startup-responsive-interactieve-website wiki die over het bedrijf Unc Inc gaat.
 
 Je kan over de volgende punten lezen:
 
