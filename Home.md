@@ -1,1 +1,1 @@
-Welcome op mijn look-and-feel-corporate-identity wiki!
+Welkom op mijn look-and-feel-corporate-identity wiki!
