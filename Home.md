@@ -13,3 +13,12 @@ Je kan over de volgende punten lezen:
 
 ## Sprint 4
 Deze leertaak hoort bij sprint 4 Look and Feel. Dit is een opdracht die je individueel of in een team uitvoert voor een opdrachtgever.
+
+## Definition of Done punten:
+Deze opdracht is done als:
+
+*  je hebt gewerkt volgens de verschillende fases van de development-lifecycle
+*  de door jou gemaakte onderdelen voldoen aantoonbaar aan de huisstijl van de opdrachtgever
+*  de CSS is gestructureerd en heeft duidelijke conventies
+*  je hebt je werk gedocumenteerd in de Readme en Wiki (met de user story, schetsen, code voorbeelden en uitleg)
+*  de website op Github staat en een live url heeft
