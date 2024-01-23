@@ -10,3 +10,6 @@ Je kan over de volgende punten lezen:
 * [Bouwen](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%F0%9F%9B%A0-Bouwen)
 * [Integreren](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%F0%9F%93%A5-Integreren)
 * [Testen](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%E2%9A%99%EF%B8%8F-Testen)
+
+## Sprint 4
+Deze leertaak hoort bij sprint 4 Look and Feel. Dit is een opdracht die je individueel of in een team uitvoert voor een opdrachtgever.
